@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.3](https://github.com/alltuner/gitcabin/compare/v0.1.2...v0.1.3) (2026-12-21)
+
+
+### Documentation Updates
+
+* link the sponsor page by its trailing-slash URL ([#63](https://github.com/alltuner/gitcabin/issues/63)) ([6de4b23](https://github.com/alltuner/gitcabin/commit/6de4b23c4a536f81a1399fd1249f784e926e6efe))
+
+
+### CI/CD Changes
+
+* build the docs with just site and deploy with Wrangler ([#65](https://github.com/alltuner/gitcabin/issues/65)) ([a75d5e8](https://github.com/alltuner/gitcabin/commit/a75d5e8fef7d1f99f5ee8af1d4010ceaa12ed257))
+
+
+### Build System
+
+* deploy the site with cf instead of wrangler ([#67](https://github.com/alltuner/gitcabin/issues/67)) ([cee6ec4](https://github.com/alltuner/gitcabin/commit/cee6ec4175b728c3206323d3e2eced2f69f8eaf4))
+
 ## [0.1.2](https://github.com/alltuner/gitcabin/compare/v0.1.1...v0.1.2) (2026-10-06)
 
 
